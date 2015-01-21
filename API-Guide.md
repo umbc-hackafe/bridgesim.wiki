@@ -35,7 +35,7 @@ Function calls operate as a regular Javascript function, except that a bit more 
 If we want to use the result of that function for another function, we must nest it within the promise's callback. If you have to call several functions and wait for them to return, look into `Promise.all`. Luckily, most important data from the API is implemented as plain values rather than accessor functions. Promises also support a second callback parameter, which will be called instead in the event of an error. This will generally happen when the client is inconsistently synchronized, which is weird and shouldn't happen.
 
 ### Receiving Updates
-***NOTE:** As of 6075dbc, updates do not properly handle inheritance. You must always bind a listener to the name of the base class to ensure updates are properly received. See #44.*
+_ **NOTE:** As of 6075dbc, updates do not properly handle inheritance. You must always bind a listener to the name of the base class to ensure updates are properly received. See [#44](https://github.com/umbc-hackafe/bridgesim/issues/44)._
 
 What if we want to receive real-time updates for a certain class of objects, or even a specific attribute for a class of objects? The client supports binding listeners through its `subscribe` method:
 
