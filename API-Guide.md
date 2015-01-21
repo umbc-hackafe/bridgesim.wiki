@@ -57,7 +57,7 @@ What if we want to receive real-time updates for a certain class of objects, or 
 
 In this example, we bind a listener to the `name` property of any `Player` object that shows its name whenever it changes. We also bind a listener to any property of any `Entity` object that will show the name of whichever attribute was updated, or when an Entity is created or destroyed.
 
-The event that is passed to an update listener can have three types: "new", "update", or "delete". Each event will be slightly different depending on the type, but all events will have the following properties:
+The event that is passed to an update listener can have three types: "new", "update", or "delete". It should also be noted that listeners which are bound to a particular attribute will *not* be called when an object is created or deleted. Each event will be slightly different depending on the type, but all events will have the following properties:
 
 * type - Either "new", "update", or "delete", according to the type of event.
 * cls - The name of the class of the object generating the event.
